@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
 <title>SSDAM-LAB 쓰담연구실</title>
-<meta name="description" content="일상을 쓰담쓰담하는 작은 앱을 만드는 쓰담연구실. 담노트 DAM:NOTE와 개발 일지.">
-<meta property="og:title" content="SSDAM-LAB 쓰담연구실">
-<meta property="og:description" content="일상을 쓰담쓰담하는 작은 앱을 만드는 곳">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#245edb">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B0%3C/text%3E%3C/svg%3E">
+<meta content="일상을 쓰담쓰담하는 작은 앱을 만드는 쓰담연구실. 담노트 DAM:NOTE와 개발 일지." name="description"/>
+<meta content="SSDAM-LAB 쓰담연구실" property="og:title"/>
+<meta content="일상을 쓰담쓰담하는 작은 앱을 만드는 곳" property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="#245edb" name="theme-color"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B0%3C/text%3E%3C/svg%3E" rel="icon"/>
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -237,50 +237,42 @@ a{color:#0b4fd1}
   .dtabs button{padding:4px 8px;font-size:12px}
 }
 </style>
-</head>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body>
-
-<div id="boot" class="screen" role="status" aria-label="불러오는 중">
-  <div class="logo"><em>🐰</em> SSDAM-LAB<br><span class="sm">쓰담연구실</span></div>
-  <div class="prog" aria-hidden="true"><i><b></b><b></b><b></b></i></div>
+<div aria-label="불러오는 중" class="screen" id="boot" role="status">
+<div class="logo"><em>🐰</em> SSDAM-LAB<br/><span class="sm">쓰담연구실</span></div>
+<div aria-hidden="true" class="prog"><i><b></b><b></b><b></b></i></div>
 </div>
-
-<main id="desk" aria-label="쓰담연구실 바탕화면">
-  <div class="icons" id="icons"></div>
+<main aria-label="쓰담연구실 바탕화면" id="desk">
+<div class="icons" id="icons"></div>
 </main>
-
-<div id="menu" role="menu" aria-label="쓰담 메뉴">
-  <div class="top"><div class="av">🐰</div>SSDAM-LAB</div>
-  <div class="cols">
-    <div class="l" id="menuL"></div>
-    <div class="r" id="menuR"></div>
-  </div>
-  <div class="bot">
-    <button class="lo" id="mlo" type="button"><i>↻</i>새로 고침</button>
-    <button class="off" id="moff" type="button"><i>⏻</i>끄기</button>
-  </div>
+<div aria-label="쓰담 메뉴" id="menu" role="menu">
+<div class="top"><div class="av">🐰</div>SSDAM-LAB</div>
+<div class="cols">
+<div class="l" id="menuL"></div>
+<div class="r" id="menuR"></div>
 </div>
-
-<nav id="bar" aria-label="작업 표시줄">
-  <button id="start" type="button" aria-haspopup="menu" aria-expanded="false"><span style="font-style:normal">🐰</span>쓰담</button>
-  <div id="tasks"></div>
-  <div id="tray"><span aria-hidden="true">🔈</span><span id="clock"></span></div>
+<div class="bot">
+<button class="lo" id="mlo" type="button"><i>↻</i>새로 고침</button>
+<button class="off" id="moff" type="button"><i>⏻</i>끄기</button>
+</div>
+</div>
+<nav aria-label="작업 표시줄" id="bar">
+<button aria-expanded="false" aria-haspopup="menu" id="start" type="button"><span style="font-style:normal">🐰</span>쓰담</button>
+<div id="tasks"></div>
+<div id="tray"><span aria-hidden="true">🔈</span><span id="clock"></span></div>
 </nav>
-
-<div id="balloon" role="status" aria-live="polite">
-  <button class="bx" type="button" aria-label="알림 닫기">✕</button>
-  <b id="bTitle">🐰 담노트를 써 보세요</b>
-  <div id="bText">로그인 없이 바로 쓰는 템플릿 메모장이에요. 설치하면 앱처럼 쓸 수 있어요.</div>
-  <div class="btns" id="bBtns"><button class="xbtn" type="button" id="bGo">📒 바로 쓰기</button><button class="xbtn" type="button" id="bIns">📲 설치 방법</button></div>
+<div aria-live="polite" id="balloon" role="status">
+<button aria-label="알림 닫기" class="bx" type="button">✕</button>
+<b id="bTitle">🐰 담노트를 써 보세요</b>
+<div id="bText">로그인 없이 바로 쓰는 템플릿 메모장이에요. 설치하면 앱처럼 쓸 수 있어요.</div>
+<div class="btns" id="bBtns"><button class="xbtn" id="bGo" type="button">📒 바로 쓰기</button><button class="xbtn" id="bIns" type="button">📲 설치 방법</button></div>
 </div>
-
-<div id="bye" class="screen">
-  <p>이제 창을 닫아도 안전합니다 🐰</p>
-  <button class="xbtn" id="rebootBtn" type="button">다시 켜기</button>
+<div class="screen" id="bye">
+<p>이제 창을 닫아도 안전합니다 🐰</p>
+<button class="xbtn" id="rebootBtn" type="button">다시 켜기</button>
 </div>
-
 <noscript><div style="position:fixed;inset:0;background:#fff;padding:24px;z-index:99999">쓰담연구실 홈페이지는 자바스크립트가 켜져 있어야 보여요. <a href="https://ssdam-lab.github.io/damnote/">담노트 바로 가기</a></div></noscript>
-
 <script>
 'use strict';
 /* ===== 여기만 고치면 되는 설정 ===== */
